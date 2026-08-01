@@ -27,7 +27,7 @@ I'm an **entrepreneur** and **Data Engineer** with a background in **Software En
 
 - **Email**: [hasanrakibul.masum@gmail.com](mailto:hasanrakibul.masum@gmail.com)  
 - **LinkedIn**: [Rakibul Hasan Masum](https://www.linkedin.com/in/pesnik/)  
-
+- **Fiverr**: [Pesnik](https://www.fiverr.com/pesnik)
 ---  
 
 Thanks for visiting! Feel free to check out my repositories and reach out if you'd like to collaborate.
