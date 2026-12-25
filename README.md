@@ -1,33 +1,40 @@
-# Hi, I'm Hasan! 👋  
+# Hi, I'm Hasan! 👋
 
-I'm an **entrepreneur** and **Data Engineer** with a background in **Software Engineering**, currently exploring the world of **AI**. My passion lies in building innovative solutions across **e-commerce**, **data warehousing**, **educational technology**, and **AI**.  
+I'm a lead engineer and entrepreneur in Dhaka, Bangladesh, working on enterprise data and AI at Banglalink Digital. I started out in software engineering. Most of what I publish here is tooling for Teradata, Hive and Airflow, or for working with coding agents, mainly in Python, Rust and TypeScript.
 
-🦫 *The Beaver* – *Industrious, Creative, Engineer, Ecosystem Shaper, Nature's Architect*.  
+🦫 *The Beaver* – *Industrious, Creative, Engineer, Ecosystem Shaper, Nature's Architect*.
 
----  
+## 🚀 Working on now
 
-## 🚀 Current Projects  
+- [**Fleet**](https://github.com/pesnik/fleet): shows which of your coding agents need you and how much room each account has left, and moves work between accounts and computers. Built in Rust. `brew install pesnik/tap/fleet`
+- [**Advent of Code in SQL**](https://github.com/pesnik/advent-of-code-sql): pure-SQL solutions, plus `aocsql`, a Rust toolchain that steps through recursive CTEs one iteration at a time. [Site](https://pesnik.github.io/advent-of-code-sql/)
 
-- [**একের ভিতর সব (Eker Vitor Sob)**](https://github.com/EkerVitorSob): A platform for interactive and visual learning, focusing on STEM subjects.  
-- [**PlugNest**](https://github.com/plugnest): A startup creating plugins and extensions to enhance software functionality.  
-- [**গুদাম (Gudam)**](https://github.com/pesnik/gudam): A lightweight data warehouse solution tailored for startups.  
-- [**Calf**](https://github.com/pesnik/calf): A large language model designed to act as the L1 engineer and knowledge keeper of the company.  
+## 🗄️ Data engineering
 
----  
+- [**superset-hetuengine-connector**](https://github.com/pesnik/superset-hetuengine-connector): connects Apache Superset to Huawei HetuEngine through Huawei's JDBC driver. [PyPI](https://pypi.org/project/superset-hetuengine-connector/)
+- [**td2hive**](https://github.com/pesnik/td2hive): backs up Teradata tables to Hive, and reports success only when the row counts on both sides match.
+- [**DAGnostics**](https://github.com/pesnik/dagnostics): uses an LLM to find and categorize the errors in failed Airflow tasks. [PyPI](https://pypi.org/project/dagnostics/)
+- [**DagSonar**](https://github.com/pesnik/dagsonar): detects changes to Airflow tasks by parsing the DAG code. [PyPI](https://pypi.org/project/dagsonar/)
+- [**tpt-builder**](https://github.com/pesnik/tpt-script-generator): builds Teradata PT scripts from Python. [PyPI](https://pypi.org/project/tpt-builder/)
 
-## 🧠 My Journey  
+## 🤖 AI and agents
 
-- **Past**: Software Engineer - Building robust applications and systems.  
-- **Present**: Data Engineer - Solving complex data problems.  
-- **Future**: Data Scientist - Aspiring to unlock the power of data through advanced analytics and ML.  
+- [**pi-teradata**](https://github.com/pesnik/pi-teradata): guard extensions and agent roles that hold the Pi coding agent to set policies when it works on Teradata.
+- [**Agent Sandbox**](https://github.com/pesnik/agent-sandbox): a self-hosted desktop, browser and VS Code in Docker that an AI agent controls over REST or MCP.
+- **My own small model**: ask it anything in the terminal on [pesnik.dev](https://pesnik.dev). I fine-tuned it, and it runs in your browser if that supports WebGPU. [Hugging Face](https://huggingface.co/pesnik)
 
----  
+## 🌱 Ventures and other projects
 
-## 📫 Let's Connect  
+- [**PlugNest**](https://github.com/plugnest): plugins and extensions, such as [informatica2airflow](https://github.com/plugnest/informatica2airflow), which generates Airflow code from Informatica metadata in VS Code.
+- [**একের ভিতর সব (Eker Vitor Sob)**](https://github.com/EkerVitorSob): interactive, visual learning for STEM subjects.
+- [**Cocoon**](https://github.com/pesnik/cocoon): a password manager for Windows and macOS, built with Rust.
 
-- **Email**: [hasanrakibul.masum@gmail.com](mailto:hasanrakibul.masum@gmail.com)  
-- **LinkedIn**: [Rakibul Hasan Masum](https://www.linkedin.com/in/pesnik/)  
+I also contribute to the tools I use. Merged in 2026: a setting in [Kaneo](https://github.com/usekaneo/kaneo/pull/1562) that lets only admins create workspaces, and one in [OmniRoute](https://github.com/cheaper-inference/OmniRoute/pull/9924) for model backends that need the system message first.
+
+## 📫 Let's connect
+
+- **Website**: [pesnik.dev](https://pesnik.dev)
+- **Email**: [hello@pesnik.dev](mailto:hello@pesnik.dev)
+- **LinkedIn**: [Rakibul Hasan Masum](https://www.linkedin.com/in/pesnik/)
 - **Fiverr**: [Pesnik](https://www.fiverr.com/pesnik)
----  
-
-Thanks for visiting! Feel free to check out my repositories and reach out if you'd like to collaborate.
+- **Elsewhere**: [PyPI](https://pypi.org/user/pesnik/) · [Hugging Face](https://huggingface.co/pesnik) · [Kaggle](https://www.kaggle.com/pesnik)
