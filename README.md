@@ -34,7 +34,7 @@ I also contribute to the tools I use. Merged in 2026: a setting in [Kaneo](https
 ## 📫 Let's connect
 
 - **Website**: [pesnik.dev](https://pesnik.dev)
-- **Email**: [hello@pesnik.dev](mailto:hello@pesnik.dev)
+- **Email**: [hi@pesnik.dev](mailto:hi@pesnik.dev)
 - **LinkedIn**: [Rakibul Hasan Masum](https://www.linkedin.com/in/pesnik/)
 - **Fiverr**: [Pesnik](https://www.fiverr.com/pesnik)
 - **Elsewhere**: [PyPI](https://pypi.org/user/pesnik/) · [Hugging Face](https://huggingface.co/pesnik) · [Kaggle](https://www.kaggle.com/pesnik)
