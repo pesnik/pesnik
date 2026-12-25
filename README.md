@@ -6,6 +6,7 @@ I'm a lead engineer and entrepreneur in Dhaka, Bangladesh, working on enterprise
 
 ## 🚀 Working on now
 
+- **Blink**: an AI assistant for Banglalink's employees, and my main project at work. It answers questions from company documents and shows its sources, and it creates and edits presentations, documents and spreadsheets. It's internal, so there's no public repo.
 - [**Fleet**](https://github.com/pesnik/fleet): shows which of your coding agents need you and how much room each account has left, and moves work between accounts and computers. Built in Rust. `brew install pesnik/tap/fleet`
 - [**Advent of Code in SQL**](https://github.com/pesnik/advent-of-code-sql): pure-SQL solutions, plus `aocsql`, a Rust toolchain that steps through recursive CTEs one iteration at a time. [Site](https://pesnik.github.io/advent-of-code-sql/)
 
